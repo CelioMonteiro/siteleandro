@@ -1,0 +1,51 @@
+/* Limpeza e base */
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* O container do tabuleiro é o grid */
+#chess-board-container {
+    display: grid !important;
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8, 60px);
+    border: 4px solid #333;
+    width: fit-content;
+    margin: 20px auto;
+    background-color: #333;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Estilo das casas */
+.casa {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Cores das casas */
+.bege { background-color: #f0d9b5; }
+.marrom { background-color: #b58863; }
+
+/* Destaque para peça selecionada */
+.selecionada {
+    background-color: #7ab25a !important;
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+    #chess-board-container {
+        grid-template-columns: repeat(8, 40px);
+        grid-template-rows: repeat(8, 40px);
+    }
+    .casa {
+        width: 40px;
+        height: 40px;
+        font-size: 25px;
+    }
+}
